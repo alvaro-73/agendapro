@@ -1,60 +1,124 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+AgendaPro – Sistema de Gerenciamento de Contatos
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+1. Identificação do aluno
 
-## About Laravel
+Número do aluno: 1°
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Nome completo: Álvaro Carvalho Pessoa
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+2. Descrição do projeto
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+O AgendaPro é um sistema web desenvolvido para facilitar o cadastro, a organização e o gerenciamento de contatos pessoais e profissionais.
 
-## Learning Laravel
+Funcionalidades implementadas
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+Cadastro e autenticação de usuários.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Aprovação de contas pelo administrador.
 
-## Laravel Sponsors
+Gerenciamento de usuários com acesso administrativo.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Cadastro, edição, visualização e exclusão de contatos.
 
-### Premium Partners
+Organização dos contatos por categorias: Pessoal, Trabalho e Outros.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Adição de fotos aos contatos.
 
-## Contributing
+Pesquisa de contatos por nome ou e-mail.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Exportação de contatos em PDF.
 
-## Code of Conduct
+Painel de controle com resumo e estatísticas da agenda.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Edição do perfil do usuário.
 
-## Security Vulnerabilities
+Interface responsiva e personalizada.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+3. Tecnologias utilizadas
 
-## License
+PHP 8.2: linguagem de programação utilizada no backend.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-"# agendapro" 
+Laravel 12: framework utilizado no desenvolvimento da aplicação.
+
+MySQL: banco de dados.
+
+HTML5: estrutura das páginas.
+
+Tailwind CSS 3: estilização e criação da interface.
+
+JavaScript: funcionalidades interativas.
+
+Alpine.js: interações na interface.
+
+Vite: compilação dos arquivos CSS e JavaScript.
+
+Laravel Breeze: autenticação de usuários.
+
+DOMPDF: geração de relatórios em PDF.
+
+4. Como executar o projeto
+
+Pré-requisitos
+
+PHP 8.2 ou superior.
+
+Composer.
+
+Node.js e NPM.
+
+MySQL.
+
+XAMPP ou outro ambiente de servidor local.
+
+Passo a passo
+
+1. Clonar o repositório
+
+git clone URL_DO_REPOSITORIO
+
+2. Entrar na pasta do projeto
+
+cd agendapro
+
+3. Instalar as dependências do PHP
+
+composer install
+
+4. Criar o arquivo de ambiente
+
+Copie o arquivo .env.example e renomeie a cópia para .env.
+
+5. Gerar a chave da aplicação
+
+php artisan key:generate
+
+6. Configurar o banco de dados
+
+Crie um banco de dados chamado agendapro no MySQL e configure as informações de conexão no arquivo .env.
+
+7. Executar as migrações
+
+php artisan migrate --seed
+
+8. Instalar as dependências do frontend
+
+npm install
+
+9. Compilar os arquivos
+
+npm run build
+
+10. Criar o link para armazenamento de imagens
+
+php artisan storage:link
+
+11. Iniciar o servidor
+
+php artisan serve
+
+Acesse o endereço:
+
+http://127.0.0.1:8000
+
+Projeto: AgendaPro
+Desenvolvido com Laravel e MySQL.
