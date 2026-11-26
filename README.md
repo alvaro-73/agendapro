@@ -1,102 +1,146 @@
-AgendaPro – Sistema de Gerenciamento de Contatos
+📅 AgendaPro
 
-1. Identificação do aluno
+Sistema Inteligente de Gerenciamento de Contatos
 
-Número do aluno: 1°
+<p align="center">
 
-Nome completo: Álvaro Carvalho Pessoa
+Organize seus contatos. Simplifique sua rotina.
 
-2. Descrição do projeto
+Uma aplicação web desenvolvida para facilitar o cadastro, a organização e o gerenciamento de contatos pessoais e profissionais.
 
-O AgendaPro é um sistema web desenvolvido para facilitar o cadastro, a organização e o gerenciamento de contatos pessoais e profissionais.
+</p>
 
-Funcionalidades implementadas
+👨‍🎓 1. Identificação do aluno
 
-Cadastro e autenticação de usuários.
+Informação
 
-Aprovação de contas pelo administrador.
+Dados
 
-Gerenciamento de usuários com acesso administrativo.
+Número do aluno
 
-Cadastro, edição, visualização e exclusão de contatos.
+1°
 
-Organização dos contatos por categorias: Pessoal, Trabalho e Outros.
+Nome completo
 
-Adição de fotos aos contatos.
+Álvaro Carvalho Pessoa
 
-Pesquisa de contatos por nome ou e-mail.
+📌 2. Sobre o projeto
 
-Exportação de contatos em PDF.
+O AgendaPro é um sistema web desenvolvido para oferecer uma maneira prática e organizada de administrar contatos.
 
-Painel de controle com resumo e estatísticas da agenda.
+A plataforma permite cadastrar informações, adicionar fotografias, separar contatos por categorias e gerar relatórios em PDF, proporcionando mais facilidade no gerenciamento das informações.
 
-Edição do perfil do usuário.
+✨ Funcionalidades implementadas
 
-Interface responsiva e personalizada.
+🔐 Autenticação: cadastro, login e recuperação de senha.
 
-3. Tecnologias utilizadas
+👥 Gestão de usuários: controle administrativo e aprovação de contas.
 
-PHP 8.2: linguagem de programação utilizada no backend.
+📇 Gerenciamento de contatos: cadastro, edição, consulta e exclusão.
 
-Laravel 12: framework utilizado no desenvolvimento da aplicação.
+🏷️ Categorias: organização entre Pessoal, Trabalho e Outros.
 
-MySQL: banco de dados.
+🖼️ Fotos: possibilidade de adicionar imagens aos contatos.
 
-HTML5: estrutura das páginas.
+🔎 Pesquisa: localização de contatos por nome ou e-mail.
 
-Tailwind CSS 3: estilização e criação da interface.
+📄 Exportação PDF: geração de relatórios da agenda.
 
-JavaScript: funcionalidades interativas.
+📊 Painel de controle: resumo e estatísticas dos contatos.
 
-Alpine.js: interações na interface.
+⚙️ Perfil: edição das informações da conta.
 
-Vite: compilação dos arquivos CSS e JavaScript.
+📱 Interface responsiva: adaptação para diferentes tamanhos de tela.
 
-Laravel Breeze: autenticação de usuários.
+🛠️ 3. Tecnologias utilizadas
 
-DOMPDF: geração de relatórios em PDF.
+Tecnologia
 
-4. Como executar o projeto
+Aplicação
 
-Pré-requisitos
+PHP 8.2
 
-PHP 8.2 ou superior.
+Linguagem do backend
 
-Composer.
+Laravel 12
 
-Node.js e NPM.
+Framework principal
 
-MySQL.
+MySQL
+
+Banco de dados
+
+HTML5
+
+Estrutura das páginas
+
+Tailwind CSS 3
+
+Estilização
+
+JavaScript
+
+Interatividade
+
+Alpine.js
+
+Componentes interativos
+
+Vite
+
+Compilação dos arquivos
+
+Laravel Breeze
+
+Sistema de autenticação
+
+DOMPDF
+
+Geração de arquivos PDF
+
+🚀 4. Como executar o projeto
+
+📋 Pré-requisitos
+
+Antes de iniciar, é necessário possuir:
+
+PHP 8.2 ou superior;
+
+Composer;
+
+Node.js e NPM;
+
+MySQL;
 
 XAMPP ou outro ambiente de servidor local.
 
-Passo a passo
+💻 Instalação
 
 1. Clonar o repositório
 
 git clone URL_DO_REPOSITORIO
 
-2. Entrar na pasta do projeto
+2. Acessar a pasta
 
 cd agendapro
 
-3. Instalar as dependências do PHP
+3. Instalar as dependências
 
 composer install
 
-4. Criar o arquivo de ambiente
+4. Configurar o ambiente
 
-Copie o arquivo .env.example e renomeie a cópia para .env.
+Copie o arquivo .env.example, renomeie a cópia para .env e configure os dados de conexão com o banco de dados MySQL.
 
 5. Gerar a chave da aplicação
 
 php artisan key:generate
 
-6. Configurar o banco de dados
+6. Criar o banco de dados
 
-Crie um banco de dados chamado agendapro no MySQL e configure as informações de conexão no arquivo .env.
+No MySQL, crie um banco de dados chamado agendapro.
 
-7. Executar as migrações
+7. Executar as migrações e os dados iniciais
 
 php artisan migrate --seed
 
@@ -108,7 +152,7 @@ npm install
 
 npm run build
 
-10. Criar o link para armazenamento de imagens
+10. Criar o link de armazenamento
 
 php artisan storage:link
 
@@ -116,9 +160,39 @@ php artisan storage:link
 
 php artisan serve
 
-Acesse o endereço:
+🌐 Acessar a aplicação
+
+Após iniciar o servidor, acesse:
 
 http://127.0.0.1:8000
 
+📂 5. Estrutura do projeto
+
+O AgendaPro utiliza a estrutura MVC do Laravel:
+
+Models: gerenciamento dos dados e relacionamento com o banco.
+
+Views: páginas e componentes da interface.
+
+Controllers: processamento das requisições e regras da aplicação.
+
+Routes: definição das rotas do sistema.
+
+Migrations: estruturação das tabelas do banco de dados.
+
+📌 Informações finais
+
 Projeto: AgendaPro
+Framework: Laravel 12
+Banco de dados: MySQL
+Finalidade: Gerenciamento de contatos pessoais e profissionais.
+
+<p align="center">
+
+📅 AgendaPro
+
+Organização inteligente para o seu dia a dia.
+
 Desenvolvido com Laravel e MySQL.
+
+</p>
