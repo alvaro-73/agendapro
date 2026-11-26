@@ -136,10 +136,31 @@ Copie o arquivo .env.example, renomeie a cópia para .env e configure os dados d
 
 php artisan key:generate
 
-6. Criar o banco de dados
+6. Configurar o banco de dados MySQL
 
-No MySQL, crie um banco de dados chamado agendapro.
+Abra o arquivo `.env`, localizado na raiz do projeto, e configure a conexão com o banco de dados.
 
+Para o AgendaPro, utilize:
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=agendapro
+DB_USERNAME=root
+DB_PASSWORD=
+
+Descrição das configurações:
+
+- `DB_CONNECTION`: tipo de banco de dados utilizado.
+- `DB_HOST`: endereço do servidor MySQL.
+- `DB_PORT`: porta de conexão do MySQL.
+- `DB_DATABASE`: nome do banco de dados (`agendapro`).
+- `DB_USERNAME`: usuário de acesso ao banco.
+- `DB_PASSWORD`: senha configurada no ambiente local.
+
+No XAMPP, o usuário padrão costuma ser `root` e a senha pode ficar vazia, caso não tenha sido alterada.
+
+Depois, abra o phpMyAdmin, crie o banco de dados com o nome `agendapro` e execute as migrações na próxima etapa.
 7. Executar as migrações e os dados iniciais
 
 php artisan migrate --seed
