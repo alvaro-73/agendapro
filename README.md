@@ -82,21 +82,21 @@ Antes de iniciar, é necessário possuir os seguintes programas instalados:
 
 Abra o terminal e execute:
 
-bash
+```bash
 git clone https://github.com/alvaro-73/agendapro.git
-
+```
 
 ### 2. Acessar a pasta do projeto
 
-bash
+```bash
 cd agendapro
-
+```
 
 ### 3. Instalar as dependências do PHP
 
-bash
+```bash
 composer install
-
+```
 
 ### 4. Configurar o ambiente
 
@@ -106,22 +106,22 @@ Em seguida, abra o arquivo `.env` e configure as variáveis de ambiente necessá
 
 ### 5. Gerar a chave da aplicação
 
-bash
+```bash
 php artisan key:generate
-
+```
 
 ### 6. Configurar o banco de dados MySQL
 
 Abra o arquivo `.env`, localizado na raiz do projeto, e configure a conexão com o banco de dados:
 
-env
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=agendapro
 DB_USERNAME=root
 DB_PASSWORD=
-
+```
 
 **Descrição das configurações:**
 
@@ -140,33 +140,33 @@ Depois, abra o **phpMyAdmin** e crie um banco de dados com o nome `agendapro`.
 
 Com o banco de dados criado e configurado, execute:
 
-bash
+```bash
 php artisan migrate --seed
-
+```
 
 ### 8. Instalar as dependências do frontend
 
-bash
+```bash
 npm install
-
+```
 
 ### 9. Compilar os arquivos do frontend
 
-bash
+```bash
 npm run build
-
+```
 
 ### 10. Criar o link de armazenamento
 
-bash
+```bash
 php artisan storage:link
-
+```
 
 ### 11. Iniciar o servidor
 
-bash
+```bash
 php artisan serve
-
+```
 
 ---
 
@@ -176,7 +176,7 @@ Após iniciar o servidor, abra o navegador e acesse:
 
 <div align="center">
 
-### 🔗 [http://127.0.0.1:8000](http://127.0.0.1:8000)
+### 🔗 http://127.0.0.1:8000
 
 </div>
 
